@@ -4,4 +4,4 @@ Welcome to the ddb wiki! This is a place for eldr to keep their thoughts on ddbs
 
 # Content
 
-[[ddb tradeoffs|ddb_tradeoffs]]
+[[Distributed Database Tradeoffs|Distributed-Database-Tradeoffs]]
