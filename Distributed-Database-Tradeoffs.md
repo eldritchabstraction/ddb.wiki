@@ -8,4 +8,18 @@ Like most theoretical implementations, dbs have tradeoffs. The CAP theorem state
 
 # Motivation: NoSQL versus SQL
 
-Conventionally, SQL dbs have poor horizontal scaling. NoSQL dbs improve horizontal scalability.
+Conventionally, SQL dbs have poor horizontal scaling. SQL dbs don't have mechanics to deal with network partitioning. NoSQL dbs improve horizontal scalability, but as a result need to give up consistency (by responding with poor or erroneous data) or give up availability (by not responding until all dbs are reconnected).
+
+# Motivation: Data models
+
+- relational: support ACID (atomicity, consistency, isolation, durability)
+- key-value: everything is based on key pairs
+- column-oriented: still use tables, no joins (ELDR: needs work here)
+- document-oriented: store structured documents, no joins, good for mapping to OOP (ELDR: needs work here)
+
+# References
+<http://blog.nahurst.com/visual-guide-to-nosql-systems>
+
+# TOREAD
+
+<https://www.tutorialspoint.com/cassandra/cassandra_data_model.htm>
